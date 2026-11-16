@@ -10,7 +10,6 @@ import { ToggleDark } from './ToggleDark'
 import { ToggleLang } from './ToggleLang'
 import { Button } from './Button'
 import { cn } from '@/lib/utils'
-import { DEFAULTS } from '@/lib/content-defaults'
 
 const navLinks = [
   { key: 'nav.about', href: '/#about' },
@@ -118,9 +117,8 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
               className="ml-2"
             >
               <a
-                href={DEFAULTS.nav.bookCallUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/#contact"
+                onClick={(e) => handleNavClick(e, '/#contact')}
               >
                 {t('nav.book_call')}
               </a>
@@ -173,9 +171,8 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
                 <ToggleDark />
                 <Button asChild size="sm" className="ml-auto">
                   <a
-                    href={DEFAULTS.nav.bookCallUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="/#contact"
+                    onClick={(e) => handleNavClick(e, '/#contact')}
                   >
                     {t('nav.book_call')}
                   </a>

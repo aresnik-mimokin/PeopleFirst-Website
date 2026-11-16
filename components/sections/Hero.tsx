@@ -4,7 +4,6 @@ import { motion } from 'framer-motion'
 import { ArrowRight, ChevronDown } from 'lucide-react'
 import { useTranslation } from '@/lib/i18n-context'
 import { Button } from '@/components/ui/Button'
-import { DEFAULTS } from '@/lib/content-defaults'
 
 const containerVariants = {
   hidden: {},
@@ -98,9 +97,14 @@ export function Hero() {
               className="group"
             >
               <a
-                href={DEFAULTS.hero.ctaUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
+                onClick={(e) => {
+                  const el = document.getElementById('contact')
+                  if (el) {
+                    e.preventDefault()
+                    el.scrollIntoView({ behavior: 'smooth' })
+                  }
+                }}
               >
                 {t('hero.cta_primary')}
                 <ArrowRight

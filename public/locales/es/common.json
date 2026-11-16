@@ -7,7 +7,7 @@
     "clients": "Clientes",
     "blog": "Blog",
     "contact": "Contacto",
-    "book_call": "Agendar Llamada"
+    "book_call": "¡Hablemos!"
   },
   "blog": {
     "eyebrow": "Blog",
@@ -23,7 +23,7 @@
     "headline": "Escalando Equipos de Ingeniería e IA",
     "headline_accent": "en LATAM, USA y Europa",
     "subheadline": "Conectamos a las empresas de tecnología de mayor crecimiento con talento excepcional en ingeniería e IA — con precisión, eficiencia y velocidad.",
-    "cta_primary": "Agendar Llamada",
+    "cta_primary": "¡Hablemos!",
     "cta_secondary": "Saber Más"
   },
   "problem": {

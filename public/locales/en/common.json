@@ -7,7 +7,7 @@
     "clients": "Clients",
     "blog": "Blog",
     "contact": "Contact",
-    "book_call": "Book a Call"
+    "book_call": "Let's talk!"
   },
   "blog": {
     "eyebrow": "Blog",
@@ -23,7 +23,7 @@
     "headline": "Scaling Engineering & AI Teams",
     "headline_accent": "in LATAM, USA & Europe",
     "subheadline": "We connect the fastest-growing tech companies with exceptional engineering and AI talent — precisely, efficiently, and at velocity.",
-    "cta_primary": "Book a Call",
+    "cta_primary": "Let's talk!",
     "cta_secondary": "Learn More"
   },
   "problem": {
