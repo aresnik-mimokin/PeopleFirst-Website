@@ -55,6 +55,7 @@ export function About() {
             >
               <p className="text-xs text-muted-foreground mb-1">Founded</p>
               <p className="font-display font-bold text-2xl gradient-text">PeopleFirst</p>
+              <p className="text-xs font-medium text-foreground/80">Talent Partners</p>
               <p className="text-xs text-muted-foreground mt-0.5">by Carla Costantini</p>
             </motion.div>
           </motion.div>
@@ -77,9 +78,11 @@ export function About() {
             </h2>
             <p className="text-purple-400/80 font-medium mb-6">{t('about.subtitle')}</p>
 
-            <p className="text-muted-foreground leading-relaxed mb-8">
-              {t('about.bio')}
-            </p>
+            <div className="flex flex-col gap-4 text-muted-foreground leading-relaxed mb-8">
+              <p>{t('about.bio')}</p>
+              <p>{t('about.bio_2')}</p>
+              <p>{t('about.bio_3')}</p>
+            </div>
 
             <ul className="flex flex-col gap-4" aria-label="Carla's credentials">
               {credentials.map((cred, i) => (
@@ -98,6 +101,8 @@ export function About() {
                 </motion.li>
               ))}
             </ul>
+
+            <p className="mt-8 text-xs text-muted-foreground">{t('about.formerly')}</p>
           </motion.div>
         </div>
       </div>

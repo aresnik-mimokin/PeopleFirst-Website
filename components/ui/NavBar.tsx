@@ -86,6 +86,7 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
                 : 'text-white group-hover:text-purple-300',
             )}>
               People<span className="text-purple-500">First</span>
+              <span className="ml-1.5 font-semibold text-sm opacity-80">Talent Partners</span>
             </span>
           </Link>
 

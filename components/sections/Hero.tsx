@@ -63,7 +63,7 @@ export function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500" />
               </span>
-              IT · Data · AI Recruiting
+              {t('hero.badge')}
             </span>
           </motion.div>
 
@@ -83,6 +83,8 @@ export function Hero() {
             className="text-base sm:text-lg md:text-xl text-white/60 max-w-2xl leading-relaxed"
           >
             {t('hero.subheadline')}
+            <br />
+            {t('hero.subheadline_2')}
           </motion.p>
 
           {/* CTAs */}
@@ -116,7 +118,7 @@ export function Hero() {
             <Button
               variant="outline"
               size="lg"
-              onClick={scrollToNext}
+              onClick={() => document.getElementById('process')?.scrollIntoView({ behavior: 'smooth' })}
               className="border-white/20 text-white/70 hover:bg-white/5 hover:border-white/40 hover:text-white"
             >
               {t('hero.cta_secondary')}
@@ -128,8 +130,8 @@ export function Hero() {
             variants={itemVariants}
             className="flex items-center gap-2 mt-4 text-sm text-white/40"
           >
-            <span>Trusted by</span>
-            <span className="text-white/70 font-medium">Hotel Engine · dLocal · Stay AI · Deepcell</span>
+            <span>{t('hero.trusted_by')}</span>
+            <span className="text-white/70 font-medium">dLocal · Hotel Engine · Stay AI · Deepcell</span>
           </motion.div>
         </motion.div>
       </div>

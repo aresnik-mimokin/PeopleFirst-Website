@@ -29,6 +29,11 @@ export function Specializations() {
     accent: accentColors[i],
     hover: hoverColors[i],
     titleKey: ['specializations.col1_title', 'specializations.col2_title', 'specializations.col3_title'][i],
+    descriptionKey: [
+      'specializations.col1_description',
+      'specializations.col2_description',
+      'specializations.col3_description',
+    ][i],
   }))
 
   return (
@@ -62,7 +67,7 @@ export function Specializations() {
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto" role="list" aria-label="Specialization areas">
-          {columns.map(({ title, titleKey, Icon, accent, hover, roles }, i) => (
+          {columns.map(({ title, titleKey, descriptionKey, Icon, accent, hover, roles }, i) => (
             <motion.article
               key={title}
               role="listitem"
@@ -76,7 +81,8 @@ export function Specializations() {
                 <Icon className="h-6 w-6" aria-hidden="true" />
               </div>
 
-              <h3 className="font-display font-bold text-xl mb-5">{t(titleKey)}</h3>
+              <h3 className="font-display font-bold text-xl mb-3">{t(titleKey)}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed mb-5">{t(descriptionKey)}</p>
 
               <ul className="flex flex-col gap-2.5" aria-label={`${t(titleKey)} roles`}>
                 {roles.map((role) => (
