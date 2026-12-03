@@ -1,0 +1,162 @@
+title: 'How do you assess cultural fit in a tech interview without turning it into an exam?'
+titleEs: '¿Cómo evaluar el fit cultural en una entrevista tech sin que se sienta como un examen?'
+coverImage: /images/blog/assess-cultural-fit-tech-interview-fintech/coverImage.png
+publishedDate: 2026-12-30
+author: Carla Costantini
+excerpt: >-
+  How to assess cultural fit when hiring engineers for a fintech: define fit in the intake, run the interview as a conversation between peers, align scorecards and check references.
+excerptEs: >-
+  Cómo evaluar el fit cultural al contratar engineers para una fintech: definilo en la intake, hacé la entrevista como una charla entre pares, alineá los scorecards y chequeá referencias.
+tags:
+  - Fintech
+  - Cultural Fit
+  - Interviews
+draft: true
+content: |
+  Define what fit means for your team before the search starts, then run the interview as an open conversation about real situations the candidate has lived. Ask for specific moments, follow up on the details, and compare what you hear with the behaviors you defined in the intake. People who feel at ease tell you how they actually work.
+
+  You hired the strongest technical profile of the process. Six months later, they're leaving, and the team is relieved. Nobody asked how they handle a Friday incident or a decision they disagree with.
+
+  ## What does cultural fit mean in a fintech engineering team?
+
+  Cultural fit describes how well a person's way of working matches how your team works: how decisions get made, the pace, how people give feedback, how they handle risk and regulation. Defined through behaviors, it leaves background, age and hobbies out of the evaluation, which keeps bias out of the conversation.
+
+  In a fintech, fit carries extra weight. Engineers ship fast and also work with compliance, audits and money moving through the platform. The engineers who do well there enjoy that balance between speed and control.
+
+  ## How do you define cultural fit before the search starts?
+
+  In the intake meeting with the hiring manager. These are the questions I ask in every intake:
+
+  1. Who has thrived in this team, and what do they have in common?
+  2. Who left in their first year, and why?
+  3. How does the team make a technical decision when people disagree?
+  4. What happens when there's a production incident outside working hours?
+  5. What will this person own in their first six months?
+
+  The answers become three or four concrete behaviors to listen for in every interview.
+
+  ## Which questions reveal cultural fit in a conversation?
+
+  | What you want to learn | Question to ask | Signal to listen for |
+  | --- | --- | --- |
+  | How they make decisions | Tell me about a technical decision you disagreed with. What did you do? | They explain the other side and how the team got to a decision |
+  | How they handle pressure | Walk me through the last incident you worked on, minute by minute | Specific steps, who they called, what they learned |
+  | How they work with process | When did a compliance or security requirement change your plan? | They see the reason behind the requirement |
+  | What motivates them | Which project are you proudest of, and why that one? | The reason matches what your team offers |
+  | How they give and take feedback | What's the last piece of feedback that changed how you work? | A concrete change, told without defensiveness |
+
+  The real answer usually shows up in the follow-up: "What did you do next?" and "How did you feel?"
+
+  ## Why should the interview feel like a conversation?
+
+  A candidate who feels listened to shares how they really work. As a psychologist, I run interviews as conversations between peers: I share how the team works, I listen actively and I ask about real situations. We're in the business of ending interviews that feel like an exam.
+
+  [Structure still matters](/blog/competency-based-interviews-for-tech-roles-how-to-avoid-candidates-who-look-great-on-paper-but-don-t-work-out). Organizations without a standardized interview process are five times more likely to make a bad hire, and 43% of employers who made a bad hire said they felt pressured to hire quickly (SHRM, citing Brandon Hall Group and CareerBuilder). A conversation can follow a clear structure: the same behaviors, the same core questions, the same scorecard for every candidate.
+
+  ## How do you keep interviewers aligned on cultural fit?
+
+  Share the behaviors from the intake with everyone on the loop and score them separately from technical skills. In Ashby's 2026 data, about 38% of interviewer scorecard pairs differ by at least one point (Ashby, 2026). A short debrief after each candidate, focused on those behaviors, closes most of that gap.
+
+  Then check references with the same lens, and stay in touch with the new hire after the offer. Follow-up in the first months is where you confirm the fit you saw in the interview.
+
+  ## FAQs
+
+  ### How do you assess cultural fit in a technical interview?
+
+  Define three or four behaviors in the intake, ask about real situations the candidate lived, follow up on the details and score fit separately from technical skills.
+
+  ### Is hiring for cultural fit a source of bias?
+
+  It can be when fit means similarity. Defining fit through observable behaviors, such as how someone makes decisions or handles feedback, and using the same questions for every candidate keeps the evaluation fair.
+
+  ### Who should assess cultural fit in a fintech hiring process?
+
+  The recruiter in the first conversation and the hiring manager later in the loop, both using the behaviors defined in the intake.
+
+  ### Does cultural fit reduce turnover in engineering teams?
+
+  People who match how a team works stay motivated, and motivated people stay and create impact. A talented engineer without motivation rarely stays long.
+
+  ### Does PeopleFirst Talent Partners assess cultural fit?
+
+  Yes. Carla Costantini, founder of PeopleFirst Talent Partners and a psychologist, filters every shortlist by skills and cultural fit for fintechs from Series A to post-IPO.
+
+  ---
+
+  **Hiring for a role where fit matters as much as the stack?** Tell me about your team through the [contact form on my website](/#contact).
+
+  *About the author: [Carla Costantini](https://www.linkedin.com/in/carlacostantini/) is the founder of PeopleFirst Talent Partners. She's a psychologist with 7+ years in tech recruiting since 2019, including three years in-house at a fintech unicorn.*
+contentEs: |
+  Definí qué significa el fit para tu equipo antes de empezar la búsqueda, y hacé la entrevista como una charla abierta sobre situaciones reales que vivió la persona. Pedí momentos concretos, repreguntá los detalles y compará lo que escuchás con los comportamientos que definiste en la intake. Cuando la persona está cómoda, te cuenta cómo trabaja de verdad.
+
+  Contrataste al perfil técnico más fuerte del proceso. Seis meses después se va, y el equipo respira aliviado. Nadie le preguntó cómo maneja un incidente un viernes a la noche o una decisión con la que no está de acuerdo.
+
+  ## ¿Qué significa el fit cultural en un equipo de engineering de una fintech?
+
+  El fit cultural describe cuánto se parece la forma de trabajar de una persona a la de tu equipo: cómo se toman las decisiones, el ritmo, cómo se da feedback, cómo se maneja el riesgo y la regulación. Definido a partir de comportamientos, deja afuera de la evaluación el origen, la edad o los hobbies, y eso mantiene los sesgos lejos de la charla.
+
+  En una fintech, el fit pesa todavía más. Los engineers salen rápido a producción y, al mismo tiempo, conviven con compliance, auditorías y plata que se mueve por la plataforma. A quienes rinden ahí les gusta ese equilibrio entre velocidad y control.
+
+  ## ¿Cómo definís el fit cultural antes de buscar?
+
+  En la intake meeting con el hiring manager. Estas son las preguntas que hago en cada intake:
+
+  1. ¿Quién funcionó muy bien en este equipo, y qué tienen en común?
+  2. ¿Quién se fue en su primer año, y por qué?
+  3. ¿Cómo toma una decisión técnica el equipo cuando hay desacuerdo?
+  4. ¿Qué pasa cuando hay un incidente en producción fuera de horario?
+  5. ¿De qué se va a ocupar esta persona en sus primeros seis meses?
+
+  Las respuestas se convierten en tres o cuatro comportamientos concretos para escuchar en cada entrevista.
+
+  ## ¿Qué preguntas muestran el fit cultural en una charla?
+
+  | Qué querés saber | Qué preguntar | Qué señal escuchar |
+  | --- | --- | --- |
+  | Cómo decide | Contame de una decisión técnica con la que no estabas de acuerdo. ¿Qué hiciste? | Explica la otra postura y cómo llegó el equipo a una decisión |
+  | Cómo maneja la presión | Contame el último incidente en el que trabajaste, minuto a minuto | Pasos concretos, a quién llamó y qué aprendió |
+  | Cómo trabaja con procesos | ¿Cuándo un requisito de compliance o seguridad te cambió el plan? | Entiende el porqué del requisito |
+  | Qué lo motiva | ¿De qué proyecto estás más orgulloso, y por qué ese? | El motivo coincide con lo que ofrece tu equipo |
+  | Cómo da y recibe feedback | ¿Cuál fue el último feedback que te cambió la forma de trabajar? | Un cambio concreto, contado sin ponerse a la defensiva |
+
+  La respuesta de verdad suele aparecer en la repregunta: "¿Y qué hiciste después?" y "¿Cómo te sentiste?".
+
+  ## ¿Por qué la entrevista tiene que sentirse como una charla?
+
+  Una persona que se siente escuchada cuenta cómo trabaja de verdad. Como psicóloga, hago las entrevistas como charlas entre pares: cuento cómo trabaja el equipo, escucho de forma activa y pregunto por situaciones reales. Estamos en el negocio de terminar con las entrevistas que se sienten como un examen.
+
+  [La estructura sigue importando](/blog/competency-based-interviews-for-tech-roles-how-to-avoid-candidates-who-look-great-on-paper-but-don-t-work-out). Las organizaciones sin un proceso de entrevistas estandarizado tienen cinco veces más chances de hacer una mala contratación, y el 43% de los empleadores que hicieron una mala contratación dijeron que se sintieron presionados a contratar rápido (SHRM, con datos de Brandon Hall Group y CareerBuilder). Una charla puede tener una estructura clara: los mismos comportamientos, las mismas preguntas base y el mismo scorecard para cada candidato.
+
+  ## ¿Cómo alineás a los entrevistadores sobre el fit cultural?
+
+  Compartí los comportamientos de la intake con todas las personas que entrevistan y puntualos aparte de las skills técnicas. En los datos 2026 de Ashby, cerca del 38% de los pares de scorecards difiere en al menos un punto (Ashby, 2026). Un debrief corto después de cada candidato, enfocado en esos comportamientos, achica gran parte de esa diferencia.
+
+  Después, chequeá referencias con la misma mirada y seguí en contacto con la persona después de la offer. El seguimiento en los primeros meses es donde confirmás el fit que viste en la entrevista.
+
+  ## Preguntas frecuentes
+
+  ### ¿Cómo se evalúa el fit cultural en una entrevista técnica?
+
+  Definí tres o cuatro comportamientos en la intake, preguntá por situaciones reales que vivió la persona, repreguntá los detalles y puntuá el fit aparte de las skills técnicas.
+
+  ### ¿Contratar por fit cultural genera sesgos?
+
+  Puede pasar cuando el fit se entiende como parecido. Definirlo con comportamientos observables, como la forma de decidir o de recibir feedback, y usar las mismas preguntas con cada candidato mantiene la evaluación justa.
+
+  ### ¿Quién tiene que evaluar el fit cultural en un proceso de hiring de una fintech?
+
+  La recruiter en la primera charla y el hiring manager más adelante, los dos con los comportamientos definidos en la intake.
+
+  ### ¿El fit cultural baja el turnover en equipos de engineering?
+
+  Quien encaja con la forma de trabajar de un equipo se mantiene motivado, y quien está motivado se queda y genera impacto. Un engineer talentoso sin motivación difícilmente se quede mucho tiempo.
+
+  ### ¿PeopleFirst Talent Partners evalúa el fit cultural?
+
+  Sí. Carla Costantini, fundadora de PeopleFirst Talent Partners y psicóloga, filtra cada shortlist por skills y fit cultural para fintechs de Serie A a post-IPO.
+
+  ---
+
+  **¿Tenés un rol donde el fit importa tanto como el stack?** Contame de tu equipo en el [formulario de contacto de mi web](/#contact).
+
+  *Sobre la autora: [Carla Costantini](https://www.linkedin.com/in/carlacostantini/) es la fundadora de PeopleFirst Talent Partners. Es psicóloga y lleva más de 7 años en tech recruiting, desde 2019, tres de ellos in-house en una fintech unicornio.*
