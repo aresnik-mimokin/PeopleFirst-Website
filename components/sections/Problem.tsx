@@ -2,10 +2,10 @@
 
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { Users, Target, Zap } from 'lucide-react'
+import { User, Users, Target } from 'lucide-react'
 import { useTranslation } from '@/lib/i18n-context'
 
-const icons = [Users, Target, Zap]
+const icons = [User, Users, Target]
 
 const cardVariants = {
   hidden: { opacity: 0, y: 32 },
@@ -25,16 +25,19 @@ export function Problem() {
     {
       title: t('problem.card1_title'),
       description: t('problem.card1_description'),
+      outcome: t('problem.card1_outcome'),
       Icon: icons[0],
     },
     {
       title: t('problem.card2_title'),
       description: t('problem.card2_description'),
+      outcome: t('problem.card2_outcome'),
       Icon: icons[1],
     },
     {
       title: t('problem.card3_title'),
       description: t('problem.card3_description'),
+      outcome: t('problem.card3_outcome'),
       Icon: icons[2],
     },
   ]
@@ -54,7 +57,7 @@ export function Problem() {
           className="max-w-2xl mb-14"
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-            The Challenge
+            {t('problem.eyebrow')}
           </p>
           <h2
             id="problem-heading"
@@ -73,7 +76,7 @@ export function Problem() {
           role="list"
           aria-label="Key challenges"
         >
-          {cards.map(({ title, description, Icon }, i) => (
+          {cards.map(({ title, description, outcome, Icon }, i) => (
             <motion.article
               key={title}
               role="listitem"
@@ -81,7 +84,7 @@ export function Problem() {
               variants={cardVariants}
               initial="hidden"
               animate={inView ? 'visible' : 'hidden'}
-              className="group relative rounded-2xl border border-border/60 bg-card p-7 hover:border-purple-500/40 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/5"
+              className="group relative flex flex-col rounded-2xl border border-border/60 bg-card p-7 hover:border-purple-500/40 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/5"
             >
               {/* Gradient accent top bar */}
               <div
@@ -95,6 +98,10 @@ export function Problem() {
 
               <h3 className="font-display font-semibold text-lg mb-3">{title}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">{description}</p>
+              <p className="mt-auto pt-5 text-sm font-semibold leading-relaxed text-purple-600 dark:text-purple-300">
+                <span aria-hidden="true">→ </span>
+                {outcome}
+              </p>
             </motion.article>
           ))}
         </div>

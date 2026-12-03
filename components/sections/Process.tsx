@@ -30,7 +30,7 @@ export function Process() {
           className="text-center max-w-2xl mx-auto mb-16"
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-            Our Process
+            {t('process.eyebrow')}
           </p>
           <h2
             id="process-heading"
@@ -38,6 +38,15 @@ export function Process() {
           >
             {t('process.title')}
           </h2>
+          <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
+            {t('process.subtitle')}
+            {t('process.subtitle_2') && (
+              <>
+                <br />
+                {t('process.subtitle_2')}
+              </>
+            )}
+          </p>
         </motion.div>
 
         {/* Timeline */}

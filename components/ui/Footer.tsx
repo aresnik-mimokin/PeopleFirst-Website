@@ -69,7 +69,7 @@ export function Footer() {
           {/* Navigation column */}
           <nav aria-label="Footer navigation">
             <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
-              Navigation
+              {t('footer.nav_title')}
             </p>
             <ul className="flex flex-col gap-2" role="list">
               {footerLinks.map(({ key, href }) => (
@@ -89,7 +89,7 @@ export function Footer() {
           {/* Contact column */}
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
-              Contact
+              {t('footer.contact_title')}
             </p>
             <ul className="flex flex-col gap-2" role="list">
               <li>
@@ -114,7 +114,7 @@ export function Footer() {
             {t('footer.copyright').replace('{year}', String(year))}
           </p>
           <p className="text-xs text-muted-foreground">
-            Founder:{' '}
+            {t('footer.founder')}{' '}
             <a
               href={`mailto:${DEFAULTS.contact.email}`}
               className="hover:text-purple-400 transition-colors"

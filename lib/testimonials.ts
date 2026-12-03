@@ -13,32 +13,6 @@ export type Testimonial = {
 
 export const TESTIMONIALS: Testimonial[] = [
   {
-    name: 'Diana Tlapale',
-    role: 'Executive Director Americas, Amma',
-    linkedinUrl: 'https://www.linkedin.com/in/diana-tlapale-z/?skipRedirect=true',
-    quote: {
-      en: `I had the pleasure of working closely with Carla for a year, during which she supported our HR team across multiple markets in LATAM. Carla managed the full early stages of our recruitment process including pre-selection, candidate filtering, and first interviews, for a wide range of open positions across the region.
-
-What stood out most was how fast and reliable she was: no matter how urgent or specific the need, Carla consistently found the right candidates quickly, without ever sacrificing quality. Navigating hiring across so many different LATAM markets isn't easy, and she made it look seamless.
-
-Beyond her skills, Carla is organized, dependable, and genuinely great to work with. I'm confident she'd bring that same excellence to any team, and I recommend her without hesitation.`,
-      es: `Tuve el placer de trabajar muy de cerca con Carla durante un año, período en el que apoyó a nuestro equipo de RRHH en múltiples mercados de LATAM. Carla gestionó todas las etapas iniciales de nuestro proceso de reclutamiento, incluyendo la preselección, el filtrado de candidatos y las primeras entrevistas, para una amplia variedad de posiciones abiertas en la región.
-
-Lo que más se destacó fue lo rápida y confiable que fue: sin importar cuán urgente o específica fuera la necesidad, Carla encontraba de forma constante a los candidatos adecuados, rápidamente y sin sacrificar nunca la calidad. Contratar en tantos mercados distintos de LATAM no es fácil, y ella lo hizo parecer sencillo.
-
-Más allá de sus habilidades, Carla es organizada, confiable y realmente excelente para trabajar. Estoy seguro de que aportaría esa misma excelencia a cualquier equipo, y la recomiendo sin dudarlo.`,
-    },
-  },
-  {
-    name: 'Krik D Angacian',
-    role: 'Founder and CEO, CPG Affiliate Partners',
-    linkedinUrl: 'https://www.linkedin.com/in/krik-d-angacian-aa31771a/',
-    quote: {
-      en: `Carla is an incredibly talented recruiter. I've sourced a few employees with her and couldn't speak highly enough about her efforts and results.`,
-      es: `Carla es una reclutadora increíblemente talentosa. He incorporado a algunos empleados con ella y no puedo hablar lo suficientemente bien de su esfuerzo y de sus resultados.`,
-    },
-  },
-  {
     name: 'Marcus Araujo',
     role: 'Global AI Manager, dLocal',
     linkedinUrl: 'https://www.linkedin.com/in/marcus-mvsa/',
@@ -54,7 +28,7 @@ Carla is an exceptional recruiting partner. She understands the real needs of a 
 Beyond hiring, we also worked out how to minimize early turnover to nearly zero. The different tactics we put in place helped us build teams that, within a year, generated over 25,000 hours saved through AI-driven automation.
 
 She is highly results-oriented, skilled at resolving conflict, and without question one of the best HR professionals I have ever worked with.`,
-      es: `Trabajé de cerca con Carla durante el último año y medio, y me encuentro en una posición poco común para hablar de su trabajo desde dos ángulos: primero como candidato al que ella reclutó, y luego como su socio de reclutamiento día a día, una vez que me incorporé como AI Engineering Manager.
+      es: `Trabajé de cerca con Carla durante el último año y medio, y tengo la rara oportunidad de hablar de su trabajo desde dos lados: primero como candidato que ella reclutó, y después como su contraparte de recruiting en el día a día, cuando me sumé como AI Engineering Manager.
 
 Como entrevistador, Carla aportó estructura y claridad a todo el proceso. Estuvo disponible de forma constante y fue directa sobre qué oportunidades encajaban mejor con mis intereses y qué podía ofrecer realmente la empresa. Todo el proceso tomó menos de un mes, y al final conseguí un puesto considerablemente mejor de lo que había imaginado al principio.
 
@@ -68,12 +42,38 @@ Es muy orientada a resultados, hábil para resolver conflictos y, sin duda, una 
     },
   },
   {
+    name: 'Diana Tlapale',
+    role: 'Executive Director Americas, Amma',
+    linkedinUrl: 'https://www.linkedin.com/in/diana-tlapale-z/?skipRedirect=true',
+    quote: {
+      en: `I had the pleasure of working closely with Carla for a year, during which she supported our HR team across multiple markets in LATAM. Carla managed the full early stages of our recruitment process including pre-selection, candidate filtering, and first interviews, for a wide range of open positions across the region.
+
+What stood out most was how fast and reliable she was: no matter how urgent or specific the need, Carla consistently found the right candidates quickly, without ever sacrificing quality. Navigating hiring across so many different LATAM markets isn't easy, and she made it look seamless.
+
+Beyond her skills, Carla is organized, dependable, and genuinely great to work with. I'm confident she'd bring that same excellence to any team, and I recommend her without hesitation.`,
+      es: `Tuve el placer de trabajar muy de cerca con Carla durante un año, en el que acompañó a nuestro equipo de RR. HH. en varios mercados de LATAM. Carla se ocupó de todas las etapas iniciales de nuestro proceso de recruiting, desde la preselección y el filtrado de candidatos hasta las primeras entrevistas, para una gran variedad de posiciones en la región.
+
+Lo que más se destacó fue lo rápida y confiable que fue: sin importar cuán urgente o específica fuera la necesidad, Carla encontraba de forma constante a los candidatos adecuados, rápidamente y sin sacrificar nunca la calidad. Contratar en tantos mercados distintos de LATAM no es fácil, y ella lo hizo parecer sencillo.
+
+Más allá de sus habilidades, Carla es organizada, confiable y realmente excelente para trabajar. Estoy seguro de que aportaría esa misma excelencia a cualquier equipo, y la recomiendo sin dudarlo.`,
+    },
+  },
+  {
+    name: 'Krik D Angacian',
+    role: 'Founder and CEO, CPG Affiliate Partners',
+    linkedinUrl: 'https://www.linkedin.com/in/krik-d-angacian-aa31771a/',
+    quote: {
+      en: `Carla is an incredibly talented recruiter. I've sourced a few employees with her and couldn't speak highly enough about her efforts and results.`,
+      es: `Carla es una recruiter increíblemente talentosa. Incorporé a varias personas con ella y no tengo más que elogios para su esfuerzo y sus resultados.`,
+    },
+  },
+  {
     name: 'Alan Resnik',
     role: 'Founder and CRO, Appgrade',
     linkedinUrl: 'https://www.linkedin.com/in/alan-resnik/en/',
     quote: {
       en: `Carla is a very proactive and professional person. She gets involved well beyond recruiting. Working with her is a pleasure, and it's 100% a guarantee of results!`,
-      es: `Carla es una persona muy proactiva y profesional. Se involucra más allá del recruiting. Trabajar con ella da gusto y es 100% garantía de resultados.`,
+      es: `Carla es muy proactiva y profesional, y se involucra más allá del recruiting. Da gusto trabajar con ella y los resultados están garantizados.`,
     },
   },
 ]

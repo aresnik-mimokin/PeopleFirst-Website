@@ -5,9 +5,9 @@
 
 export const DEFAULTS = {
   seo: {
-    siteTitle: 'PeopleFirst Talent Partners — PeopleFirst Talent Partners — Tech & AI Recruiting for Startups and Scale-ups',
+    siteTitle: 'PeopleFirst Talent Partners — Tech Recruiting Partner for Fintechs',
     siteDescription:
-      'Founder-led boutique recruiting firm (formerly PeopleFirst Agency) helping startups and scale-ups hire Engineering, Data, AI and AdTech talent in LATAM, US & Europe., Data & AI talent for high-growth tech companies in LATAM, USA & Europe. Founded by Carla Costantini.',
+      'Boutique tech recruiting partner (formerly PeopleFirst Agency) helping fintechs from Series A to post-IPO hire Engineering, Data and AI talent who fits their culture, across LATAM, the US and Europe. Founded by Carla Costantini.',
     ogImage: '/images/og-default.jpg',
   },
   nav: {
@@ -97,26 +97,13 @@ export const DEFAULTS = {
     ],
   },
   process: {
-    title: 'How We Work',
+    title: 'How I Work',
     steps: [
-      {
-        number: '01',
-        title: 'Hiring Manager Alignment',
-        description:
-          'We go deep on role scope, team dynamics, and culture fit before sourcing a single candidate.',
-      },
-      {
-        number: '02',
-        title: 'Proactive Market Hunt',
-        description:
-          "We don't post and pray. We map the market, identify passive candidates, and craft personalized outreach.",
-      },
-      {
-        number: '03',
-        title: 'Attracting the Best Talent',
-        description:
-          "We sell your company's vision and product — not just the job. Top engineers choose PeopleFirst because we tell your story right.",
-      },
+      { number: '01', title: 'Intake meeting, culture first', description: '' },
+      { number: '02', title: 'Calibration in 24–48 hours', description: '' },
+      { number: '03', title: 'Proactive market hunt', description: '' },
+      { number: '04', title: 'Peer-to-peer conversations', description: '' },
+      { number: '05', title: 'Weekly visibility, and follow-up', description: '' },
     ],
   },
   globalReach: {
@@ -140,8 +127,8 @@ export const DEFAULTS = {
     title: 'Trusted by Fast-Moving Teams',
     subtitle: 'Companies that move fast trust PeopleFirst to find the talent that keeps them ahead.',
     list: [
-      { name: 'Hotel Engine', url: 'https://hotelengine.com' },
       { name: 'dLocal', url: 'https://dlocal.com' },
+      { name: 'Hotel Engine', url: 'https://hotelengine.com' },
       { name: 'Joy', url: 'https://withjoy.com' },
       { name: 'Stay AI', url: 'https://www.stayai.co' },
       { name: 'Cargo PartnersX', url: 'https://cargopartnersx.com' },
