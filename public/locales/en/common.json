@@ -51,7 +51,9 @@
     "col3_title": "AdTech",
     "col1_description": "The people behind your models, your data platform and the decisions it powers.",
     "col2_description": "The people who build and scale your product, your platform and your infrastructure.",
-    "col3_description": "The people who drive acquisition, partnerships and growth."
+    "col3_description": "The people who drive acquisition, partnerships and growth.",
+    "eyebrow": "Specializations",
+    "stages": "Series A · Series B · Series C · Series D+ · Post IPO"
   },
   "about": {
     "title": "A Partner, Not an Agency.",
@@ -64,7 +66,12 @@
     "image_alt": "Carla Costantini, Founder of PeopleFirst Talent Partners",
     "bio_2": "In my 7+ years in tech recruiting, I spent three in-house at a fintech unicorn, so I know the pace, the pressure and the kind of people who thrive in it. I don't work as an outside vendor sending CVs: I work side by side with your hiring managers, get to know your product and your culture, and only then go to market.",
     "bio_3": "As a psychologist, I read every candidate for more than their stack.",
-    "formerly": "Formerly PeopleFirst Agency."
+    "formerly": "Formerly PeopleFirst Agency.",
+    "eyebrow": "About",
+    "badge_line1": "Founded",
+    "badge_name": "PeopleFirst",
+    "badge_line3": "Talent Partners",
+    "badge_line4": "by Carla Costantini"
   },
   "process": {
     "title": "How I Work",
@@ -89,14 +96,17 @@
     "latam_description": "Deep candidate networks and market knowledge across Latin America's most active fintech and tech hubs.",
     "europe_title": "USA & Europe",
     "europe_countries": "USA · Spain · Portugal · Germany · Netherlands · UK",
-    "europe_description": "Access to North American and European talent with timezone alignment and strong remote collaboration norms."
+    "europe_description": "Access to North American and European talent with timezone alignment and strong remote collaboration norms.",
+    "eyebrow": "Coverage"
   },
   "clients": {
     "title": "Trusted by Fast-Moving Teams",
     "subtitle": "Companies that move fast trust PeopleFirst to find the talent that keeps them ahead.",
     "recommendations_title": "What clients are saying",
     "read_more": "Read more",
-    "read_less": "Show less"
+    "read_less": "Show less",
+    "eyebrow": "Clients",
+    "and_more": "& more"
   },
   "contact": {
     "title": "Tell Me What You're Hiring For",
@@ -128,13 +138,17 @@
     "direct_contact": "Or reach out directly",
     "email_contact": "carla@wearepeoplefirst.com",
     "phone_contact": "+54 9 11 XXXX-XXXX",
-    "linkedin": "LinkedIn"
+    "linkedin": "LinkedIn",
+    "eyebrow": "Contact"
   },
   "footer": {
     "tagline": "Tech recruiting partner for fintechs in LATAM, the US & Europe.",
     "copyright": "© {year} PeopleFirst Talent Partners. All rights reserved.",
     "linkedin": "LinkedIn",
-    "email": "carla@wearepeoplefirst.com"
+    "email": "carla@wearepeoplefirst.com",
+    "nav_title": "Navigation",
+    "contact_title": "Contact",
+    "founder": "Founder:"
   },
   "theme": {
     "toggle_dark": "Switch to dark mode",

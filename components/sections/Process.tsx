@@ -40,8 +40,12 @@ export function Process() {
           </h2>
           <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
             {t('process.subtitle')}
-            <br />
-            {t('process.subtitle_2')}
+            {t('process.subtitle_2') && (
+              <>
+                <br />
+                {t('process.subtitle_2')}
+              </>
+            )}
           </p>
         </motion.div>
 

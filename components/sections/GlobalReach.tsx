@@ -45,7 +45,7 @@ export function GlobalReach() {
           className="text-center max-w-2xl mx-auto mb-14"
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-            Coverage
+            {t('global_reach.eyebrow')}
           </p>
           <h2
             id="reach-heading"

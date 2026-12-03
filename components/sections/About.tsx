@@ -53,10 +53,12 @@ export function About() {
               className="absolute -bottom-4 -right-4 lg:-right-8 rounded-2xl border border-purple-500/20 bg-card/90 backdrop-blur-sm p-4 shadow-xl"
               aria-hidden="true"
             >
-              <p className="text-xs text-muted-foreground mb-1">Founded</p>
-              <p className="font-display font-bold text-2xl gradient-text">PeopleFirst</p>
-              <p className="text-xs font-medium text-foreground/80">Talent Partners</p>
-              <p className="text-xs text-muted-foreground mt-0.5">by Carla Costantini</p>
+              <p className="text-xs text-muted-foreground mb-1">{t('about.badge_line1')}</p>
+              <p className="font-display font-bold text-2xl gradient-text">{t('about.badge_name')}</p>
+              <p className="text-xs font-medium text-foreground/80">{t('about.badge_line3')}</p>
+              {t('about.badge_line4') && (
+                <p className="text-xs text-muted-foreground mt-0.5">{t('about.badge_line4')}</p>
+              )}
             </motion.div>
           </motion.div>
 
@@ -68,7 +70,7 @@ export function About() {
             className="order-1 lg:order-2"
           >
             <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-              About
+              {t('about.eyebrow')}
             </p>
             <h2
               id="about-heading"

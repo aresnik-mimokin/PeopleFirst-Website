@@ -39,7 +39,11 @@ function TestimonialCard({
           type="button"
           onClick={() => setExpanded((v) => !v)}
           aria-expanded={expanded}
-          className="self-start text-xs font-semibold uppercase tracking-widest text-purple-500 hover:text-purple-400 transition-colors"
+          className={
+            locale === 'es'
+              ? 'self-start text-sm font-semibold text-purple-500 hover:text-purple-400 transition-colors'
+              : 'self-start text-xs font-semibold uppercase tracking-widest text-purple-500 hover:text-purple-400 transition-colors'
+          }
         >
           {expanded ? t('clients.read_less') : t('clients.read_more')}
         </button>
@@ -85,7 +89,7 @@ export function Clients() {
           className="text-center max-w-2xl mx-auto mb-14"
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-            Clients
+            {t('clients.eyebrow')}
           </p>
           <h2
             id="clients-heading"
@@ -130,7 +134,7 @@ export function Clients() {
             className="flex items-center justify-center rounded-xl border border-dashed border-border/40 bg-transparent px-5 py-6"
             aria-hidden="true"
           >
-            <span className="text-xs text-muted-foreground/50 text-center">& more</span>
+            <span className="text-xs text-muted-foreground/50 text-center">{t('clients.and_more')}</span>
           </motion.div>
         </div>
 

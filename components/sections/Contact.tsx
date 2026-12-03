@@ -151,7 +151,7 @@ export function Contact() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           >
             <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-              Contact
+              {t('contact.eyebrow')}
             </p>
             <h2
               id="contact-heading"

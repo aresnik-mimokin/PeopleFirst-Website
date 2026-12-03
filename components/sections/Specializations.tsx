@@ -50,7 +50,7 @@ export function Specializations() {
           className="text-center max-w-2xl mx-auto mb-14"
         >
           <p className="text-xs font-semibold uppercase tracking-widest text-purple-500 mb-3">
-            Specializations
+            {t('specializations.eyebrow')}
           </p>
           <h2
             id="spec-heading"
@@ -62,7 +62,7 @@ export function Specializations() {
             {t('specializations.lead')}
           </p>
           <p className="mt-3 text-sm font-semibold tracking-wide text-purple-400">
-            {DEFAULTS.specializations.stages.join(' · ')}
+            {t('specializations.stages', DEFAULTS.specializations.stages.join(' · '))}
           </p>
         </motion.div>
 
@@ -94,7 +94,7 @@ export function Specializations() {
                       aria-hidden="true"
                       className="h-1.5 w-1.5 rounded-full bg-purple-500/60 flex-shrink-0"
                     />
-                    {role}
+                    {t(`specializations.roles.${role}`, role)}
                   </li>
                 ))}
               </ul>
