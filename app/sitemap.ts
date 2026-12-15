@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/posts'
+import { jobs } from '@/lib/jobs'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://wearepeoplefirst.com'
 
@@ -26,6 +27,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
+    {
+      url: `${siteUrl}/jobs`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    ...jobs.map((job) => ({
+      url: `${siteUrl}/jobs/${job.slug}`,
+      lastModified: new Date(job.datePosted),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    })),
     ...postEntries,
   ]
 }

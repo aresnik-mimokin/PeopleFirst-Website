@@ -14,6 +14,7 @@ const footerLinks = [
   { key: 'nav.process', href: '/#process' },
   { key: 'nav.clients', href: '/#clients' },
   { key: 'nav.blog', href: '/blog' },
+  { key: 'nav.jobs', href: '/jobs' },
   { key: 'nav.contact', href: '/#contact' },
 ]
 

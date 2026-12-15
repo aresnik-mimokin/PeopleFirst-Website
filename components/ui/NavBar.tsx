@@ -17,6 +17,7 @@ const navLinks = [
   { key: 'nav.process', href: '/#process' },
   { key: 'nav.clients', href: '/#clients' },
   { key: 'nav.blog', href: '/blog' },
+  { key: 'nav.jobs', href: '/jobs' },
   { key: 'nav.contact', href: '/#contact' },
 ]
 
@@ -37,7 +38,7 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
   // Close menu on resize to desktop
   useEffect(() => {
     const onResize = () => {
-      if (window.innerWidth >= 768) setMenuOpen(false)
+      if (window.innerWidth >= 1024) setMenuOpen(false)
     }
     window.addEventListener('resize', onResize)
     return () => window.removeEventListener('resize', onResize)
@@ -91,14 +92,14 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
           </Link>
 
           {/* Desktop nav */}
-          <ul className="hidden md:flex items-center gap-6" role="list">
+          <ul className="hidden lg:flex items-center gap-4 xl:gap-6" role="list">
             {navLinks.map(({ key, href }) => (
               <li key={key}>
                 <a
                   href={href}
                   onClick={(e) => handleNavClick(e, href)}
                   className={cn(
-                    'text-sm text-muted-foreground hover:text-foreground transition-colors',
+                    'whitespace-nowrap text-sm text-muted-foreground hover:text-foreground transition-colors',
                     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded',
                   )}
                 >
@@ -109,7 +110,7 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
           </ul>
 
           {/* Desktop actions */}
-          <div className="hidden md:flex items-center gap-2">
+          <div className="hidden lg:flex items-center gap-2">
             <ToggleLang />
             <ToggleDark />
             <Button
@@ -128,7 +129,7 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden flex items-center justify-center h-9 w-9 rounded-full hover:bg-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="lg:hidden flex items-center justify-center h-9 w-9 rounded-full hover:bg-muted transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             onClick={() => setMenuOpen((v) => !v)}
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={menuOpen}
@@ -151,7 +152,7 @@ export function NavBar({ alwaysSolid = false }: { alwaysSolid?: boolean }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.2, ease: 'easeOut' }}
-            className="fixed inset-x-0 top-16 z-40 bg-background/95 backdrop-blur-md border-b border-border/50 shadow-lg md:hidden"
+            className="fixed inset-x-0 top-16 z-40 bg-background/95 backdrop-blur-md border-b border-border/50 shadow-lg lg:hidden"
           >
             <div className="container py-6 flex flex-col gap-4">
               <ul className="flex flex-col gap-1" role="list">
