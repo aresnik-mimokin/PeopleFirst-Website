@@ -33,20 +33,11 @@ export const metadata: Metadata = {
     siteName: 'PeopleFirst Talent Partners',
     title: DEFAULTS.seo.siteTitle,
     description: DEFAULTS.seo.siteDescription,
-    images: [
-      {
-        url: '/images/og-default.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'PeopleFirst Talent Partners — PeopleFirst Talent Partners — Tech & AI Recruiting for Startups and Scale-ups',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: DEFAULTS.seo.siteTitle,
     description: DEFAULTS.seo.siteDescription,
-    images: ['/images/og-default.jpg'],
   },
   robots: {
     index: true,
